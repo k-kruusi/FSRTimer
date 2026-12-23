@@ -1,0 +1,13 @@
+## Interface: 16001
+## Title: FSRTimer
+## Notes: A swing-timer style bar for the five second rule. It restarts on every cast that spends mana; when it is full, your spirit regen is back. /fsr
+## Author: Kevin Kruusi
+## Version: 1.0.0
+## IconTexture: Interface\Icons\Spell_Nature_ManaRegenTotem
+## AddonCompartmentFunc: FSRTimer_OnAddonCompartmentClick
+## SavedVariables: FSRTimerDB
+## X-License: GPL-3.0
+
+Core.lua
+UI.lua
+Options.lua
